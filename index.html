@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Defines the character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Makes website responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title shown in browser tab -->
+    <title>TaskFlow | Smart Task Manager</title>
+
+    <!-- Connects external CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connects JavaScript file; defer loads it after HTML parsing -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header section -->
+    <header>
+        <div class="logo">TaskFlow<span>.</span></div>
+
+        <!-- Navigation menu -->
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#contact">Contact</a>
+            <a href="#features">Features</a>
+            <a href="#tasks"> My Tasks</a>
+        </nav>
+        <button type="button" id="themeToggle" class="theme-toggle">
+    🌙 Dark Mode
+</button>
+    </header>
+
+    <!-- Main content -->
+    <main>
+
+        <!-- Home section -->
+        <section class="hero" id="home">
+            <p class="tagline">STAY ORGANIZED. STAY PRODUCTIVE.</p>
+
+            <h1>Get Things Done,<br>
+                One Task at a Time.</h1>
+
+            <p class="hero-text">
+                Welcome to TaskFlow! Connect with us and share your
+                thoughts, questions or suggestions.
+            </p>
+        </section>
+
+
+<!-- Features section -->
+<section class="features" id="features">
+
+    <div class="features-heading">
+        <p class="tagline">WHY TASKFLOW?</p>
+        <h2>Everything You Need to Stay Organized</h2>
+        <p>Simple tools to make your daily work easier.</p>
+    </div>
+
+    <!-- CSS Grid container -->
+    <div class="features-container">
+
+        <div class="feature-card">
+            <div class="feature-icon">✓</div>
+            <h3>Easy Task Management</h3>
+            <p>Add, organize and manage your daily tasks easily.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">✉</div>
+            <h3>Quick Communication</h3>
+            <p>Contact us easily through our interactive contact form.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">⌘</div>
+            <h3>Responsive Design</h3>
+            <p>Enjoy a smooth experience on desktop, tablet and mobile.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- To-Do List Section -->
+<section class="todo-section" id="tasks">
+
+    <div class="todo-heading">
+        <p class="tagline">PLAN YOUR DAY</p>
+        <h2>My Task Manager</h2>
+        <p>Organize your work and stay productive.</p>
+    </div>
+
+    <!-- Task statistics -->
+    <div class="task-stats">
+        <div class="stat-card">
+            <h3 id="totalTasks">0</h3>
+            <p>Total Tasks</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="completedTasks">0</h3>
+            <p>Completed</p>
+        </div>
+    </div>
+
+    <!-- Task input form -->
+    <form id="taskForm" class="task-form">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a new task..."
+            aria-label="New task"
+            required
+        >
+
+        <button type="submit">+ Add Task</button>
+
+    </form>
+
+    <!-- Task list -->
+    <ul id="taskList" class="task-list"></ul>
+
+    <p id="emptyMessage">No tasks yet. Add your first task!</p>
+
+</section>
+
+
+
+        <!-- Contact form section -->
+        <section class="contact-section" id="contact">
+
+            <div class="contact-heading">
+                <p class="tagline">GET IN TOUCH</p>
+                <h2>Contact Us</h2>
+                <p>We would love to hear from you.</p>
+            </div>
+
+            <!-- Contact form -->
+            <form id="contactForm" novalidate >
+
+                <!-- Name input -->
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                    <p class="error-message" id="nameError"></p>
+                </div>
+
+                <!-- Email input -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+                    <p class="error-message" id="emailError"></p>
+                </div>
+
+                <!-- Subject input -->
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter the subject"
+                        required
+                    >
+                    <p class="error message " id="subjectError"></p>
+                </div>
+
+                <!-- Message input -->
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+                    <p class="error message " id="messageError"></p>
+                </div>
+
+                <!-- Area for JavaScript feedback -->
+                <p id="formMessage" aria-live="polite"></p>
+
+                <!-- Submit button -->
+                <button type="submit">Send Message →</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+        <p>© 2026 TaskFlow. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
