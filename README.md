@@ -40,3 +40,24 @@ Through this project, I learned DOM manipulation, JavaScript event handling, for
 **Organization:** ApexPlanet Software Pvt. Ltd.
 
 **Task:** Task 2 – Intermediate HTML, CSS and JavaScript
+
+## Project Screenshots
+
+### 1. Homepage
+![TaskFlow Homepage](screenshots/home%20page.png)
+
+### 2. Contact Form
+![Contact Form](screenshots/contact%20us.png)
+
+### 3. Task Manager
+![Task Manager](screenshots/task%20manager.png)
+
+### 4. Dark Mode
+![Dark Mode](screenshots/dark%20mode.png)
+
+### 5. Mobile Responsive Design
+![Mobile View](screenshots/mobile%20view.png)
+
+## Conclusion
+
+TaskFlow helped me gain practical experience in HTML, CSS and JavaScript. Through this project, I learned form validation, DOM manipulation, responsive web design, Flexbox, CSS Grid and LocalStorage.
