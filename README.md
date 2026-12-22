@@ -41,6 +41,8 @@ Through this project, I learned DOM manipulation, JavaScript event handling, for
 
 **Task:** Task 2 – Intermediate HTML, CSS and JavaScript
 
+
+
 ## Project Screenshots
 
 ### 1. Homepage
